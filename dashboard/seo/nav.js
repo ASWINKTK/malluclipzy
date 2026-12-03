@@ -18,7 +18,7 @@
  * This file is imported by the browser bundle too, so keep it free of Node
  * APIs and of imports that would pull the SEO page data into the app. */
 
-export const REPO_URL = 'https://github.com/mutonby/openshorts'
+export const REPO_URL = 'https://github.com/ASWINKTK/malluclipzy'
 
 /* `/#app` opens the app (main.jsx): the paste box and the clip generator.
  * `/#app?login=1` opens it with the sign-in dialog already up (App.jsx). */
@@ -95,8 +95,8 @@ export const NAV_LINKS = [
 ]
 
 export const NAV_STRINGS = {
-  en: { cta: 'Get free clips', ctaHint: 'First video free up to 60 min, no card. No watermark from $12/month, or self-host free (MIT).', openApp: 'Open app', login: 'Log in', menu: 'Menu', main: 'Main', github: 'OpenShorts on GitHub' },
-  es: { cta: 'Clips gratis', ctaHint: 'Primer vídeo gratis hasta 60 min, sin tarjeta. Sin marca de agua desde 12 $/mes, o autoalojado gratis (MIT).', openApp: 'Abrir la app', login: 'Iniciar sesión', menu: 'Menú', main: 'Principal', github: 'OpenShorts en GitHub' },
+  en: { cta: 'Get free clips', ctaHint: 'First video free up to 60 min, no card. No watermark from $12/month, or self-host free (MIT).', openApp: 'Open app', login: 'Log in', menu: 'Menu', main: 'Main', github: 'MalluClipzy on GitHub' },
+  es: { cta: 'Clips gratis', ctaHint: 'Primer vídeo gratis hasta 60 min, sin tarjeta. Sin marca de agua desde 12 $/mes, o autoalojado gratis (MIT).', openApp: 'Abrir la app', login: 'Iniciar sesión', menu: 'Menú', main: 'Principal', github: 'MalluClipzy en GitHub'' },
 }
 
 const pick = (v, lang) => (v && typeof v === 'object' ? v[lang] || v.en : v)
